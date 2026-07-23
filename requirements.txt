@@ -1,0 +1,5 @@
+yt-dlp
+customtkinter
+mutagen
+requests
+google-genai
